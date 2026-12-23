@@ -1,0 +1,20 @@
+{
+  "name": "taste-vector-scoring",
+  "version": "1.0.0",
+  "description": "Rank travel candidates by a six-axis taste vector, keep category floors and filter removed places before the LLM sees them.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kangbin Kim (https://github.com/kxngv1n)",
+  "engines": { "node": ">=22.18" },
+  "exports": { ".": "./src/index.ts" },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "experiments": "node scripts/experiments.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  },
+  "keywords": ["recommendation", "personalization", "ranking", "travel", "llm"]
+}
