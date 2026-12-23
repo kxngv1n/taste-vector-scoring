@@ -1,5 +1,22 @@
-# Data
+# 데이터
 
-`tokyo.json`(1,098곳), `seoul.json`(956곳): OpenStreetMap에서 뽑은 장소에 장소 종류(`types`, Google Places 형식으로 변환)와 카테고리를 붙였다. 별점, 리뷰 수, 가격대는 OSM에 없어서 넣지 않았다. `famous`는 위키데이터 항목이 있는 장소다.
+OpenStreetMap에서 수집한 도쿄와 서울의 장소 2,054곳이다.
 
-© OpenStreetMap contributors, [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+| 파일 | 장소 수 |
+|---|---:|
+| `tokyo.json` | 1,098 |
+| `seoul.json` | 956 |
+
+| 필드 | 내용 |
+|---|---|
+| `id` | OpenStreetMap 객체 유형의 첫 글자와 번호 |
+| `name` | 장소 이름 |
+| `category` | 범주(식사, 관광, 자연, 쇼핑, 힐링, 액티비티) |
+| `types` | 장소 종류. OpenStreetMap 태그를 Google Places의 유형 이름으로 변환 |
+| `famous` | 위키데이터 항목이 있으면 1(있는 경우에만 표기) |
+
+별점, 리뷰 수, 가격대는 OpenStreetMap에 없어 포함하지 않았다.
+
+## 라이선스
+
+© OpenStreetMap contributors. [Open Database License(ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/)을 따른다.
