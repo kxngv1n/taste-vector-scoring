@@ -2,7 +2,7 @@ import type { TasteVector } from "./types.ts";
 
 /**
  * Taste vectors derived from the MTTI travel-type test (see the mtti-travel-type repo).
- * Three test axes, each -100..100: AR (active ↔ relaxed), VC (local ↔ landmark), LE (efficient ↔ gourmet).
+ * Three test axes, each -100..100: AR (packed ↔ relaxed), VC (explorer ↔ stable), LE (inquiry ↔ sensory). Picking the first pole adds 20 per item.
  * Coefficients follow the design document (Eachus, Plog). Values are clamped to 0..100.
  */
 export function tasteFromAxes({ AR = 0, VC = 0, LE = 0 }: { AR?: number; VC?: number; LE?: number }): Required<TasteVector> {
